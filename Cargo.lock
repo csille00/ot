@@ -2784,7 +2784,6 @@ dependencies = [
  "ast-grep-core",
  "ast-grep-language",
  "regex",
- "serde",
  "serde_json",
 ]
 
