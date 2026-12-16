@@ -266,7 +266,6 @@ mod nvim_tests {
         if Command::new("nvim").arg("--version").output().is_err() {
             return;
         }
-        let turns = vec![Turn { who: Who::Claude, text: "Done.".into(), at: 0, times: 1, agent: None }];
         let c = prepare(&agent()).unwrap();
         run(&c, &["call setline(1, 'kept for later')", "q"]);
         assert!(written(&c).is_none(), ":q sends nothing");
